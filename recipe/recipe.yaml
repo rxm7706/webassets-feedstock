@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/w/webassets/webassets-${{ version 
+  url: https://files.pythonhosted.org/packages/source/w/webassets/webassets-${{ version 
     }}.tar.gz
   sha256: 0520e5fd6fbcc012f486fefc61b966474da8fc1b35b0569a9ec2cb0782f1607a
 
